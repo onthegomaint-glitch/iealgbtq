@@ -1,10 +1,10 @@
 # Resource list — review before adding to the site
 
-**Status:** These entries are integrated into **`index.html`** (Resources, Training, and Advocacy). Use this file to track vetting, removals, and future additions; update the site when the list changes.
+**Status:** These entries are integrated into the live site (`resources.html`, `training.html`, `advocacy.html`, etc.). Use this file to track vetting, removals, and future additions; update the site when the list changes.
 
-**Purpose:** Public, easy-to-find organizations and pages to vet for fit, accuracy, and alignment with IEA/caucus messaging before linking on the website.
+**Purpose:** Public, easy-to-find organizations and pages to vet for fit, accuracy, and alignment with NEA LGBTQ+ Caucus messaging before linking on the website.
 
-**Review checklist (for each link):** Is it still current? Appropriate for K–12 educators and families? Any disclaimer needed? Does IEA communications approve listing it?
+**Review checklist (for each link):** Is it still current? Appropriate for K–12 educators and families? Any disclaimer needed? Does caucus/NEA communications approve listing it?
 
 ---
 
@@ -14,7 +14,7 @@
 |----------|-----|---------------------|
 | GLSEN (K–12 LGBTQ+ education) | https://www.glsen.org/ | Research, policy maps, educator tools, GSA support |
 | GLSEN — Idaho advocates / state context | https://maps.glsen.org/advocates/idaho-advocates/ | State-level advocacy contacts and context |
-| NEA — LGBTQ+ resources | https://www.nea.org/resource-library/nea-lgbtq-resources/ | Aligns with NEA family; IEA is NEA-affiliated — strong candidate |
+| NEA — LGBTQ+ resources | https://www.nea.org/resource-library/nea-lgbtq-resources/ | Aligns with NEA family — strong candidate |
 | Learning for Justice (SPLC) — LGBTQ+ inclusion | https://www.splcenter.org/learning-for-justice/supporting-lgbtq-rights-and-inclusion/ | Classroom and school climate materials |
 | Learning for Justice — LGBTQ resources hub | https://www.learningforjustice.org/lgbtq-resources | Guides and PD-oriented content |
 | PFLAG — find resources | https://pflag.org/find-resources/ | Families, allies, chapters |
@@ -92,7 +92,7 @@
 * Remove or merge duplicates after review.
 * Add **short descriptions** in the same voice as the rest of the site.
 * Decide whether to list **phone numbers** (crisis lines) on-page or only link out.
-* Run this list past **IEA communications** and legal if listing advocacy orgs next to union messaging.
+* Run this list past **caucus / NEA communications** and legal if listing advocacy orgs next to union messaging.
 * Re-check **Idaho legislation** URLs each session — links and bill numbers change.
 
 ---

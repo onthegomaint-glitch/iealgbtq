@@ -1,17 +1,19 @@
 # NEA-LGBTQ+ Caucus website — content inventory for rebuild
 
-**Source:** [https://nea-lgbtqc.org/](https://nea-lgbtqc.org/)  
-**Purpose:** Snapshot of public copy, structure, and URLs to support rebuilding `nea-lgbtqc.org`. Re-verify dates, forms, and PDFs before launch.
+**Source:** Legacy public copy and structure captured for migration into this repository (no live external caucus URL reference).
 
-**Organization:** NEA GLBTC Inc — registered 501(c)(3).  
-**General contact (as listed on site):** [info@nea-lgbtqc.org](mailto:info@nea-lgbtqc.org)
+**Purpose:** Snapshot of topics, modules, and file-level targets to implement or port on this static site. Re-verify dates, forms, and PDFs before launch.
+
+**Organization:** NEA GLBTC Inc — registered 501(c)(3).
+
+**General contact:** Use the caucus email addresses published on the **Connect** page and in the site footer (`connect.html`, `index.html`).
 
 ---
 
 ## Positioning / audience
 
 - Site serves **NEA’s ~3 million members** and allies with information and resources for public schools.
-- Tagline theme: **“Join with NEA to PROTECT PUBLIC SCHOOLS”** (with link-outs to NEA press/action content).
+- Tagline theme: **“Join with NEA to PROTECT PUBLIC SCHOOLS”** (with link-outs to NEA press/action content on `nea.org` where appropriate).
 
 ---
 
@@ -31,7 +33,7 @@
 
 | Top-level | Subpages / notes |
 |-----------|------------------|
-| **Home** | `/` |
+| **Home** | `/` → `index.html` |
 | **Events** | 2026 NEA-RA; 2026 Dinner; 2027 Social Justice & Leadership Conference |
 | **Governance** | Leadership; Bylaws; Standing Rules |
 | **Membership** | Join/Renew; Foundation Members |
@@ -42,32 +44,32 @@
 
 ## Featured programs & homepage modules (rebuild as cards/sections)
 
-| Module | Notes / URLs |
-|--------|----------------|
-| **I'm HERE** | Overview: [whatisimhere.html](https://www.nea-lgbtqc.org/whatisimhere.html); orders/toolkit: [imhere.html](https://nea-lgbtqc.org/imhere.html); email [imhere@nea-lgbtqc.org](mailto:imhere@nea-lgbtqc.org) |
-| **2025–26 Rainbow Series** | Series branding on homepage — pull detail from inner page if present |
+| Module | Notes / implementation targets |
+|--------|-------------------------------|
+| **I'm HERE** | Implement as `im-here.html` (overview, toolkit via QR, ordering by email). Program contact email listed on that page. |
+| **2025–26 Rainbow Series** | Series branding — add section when copy and assets are ready |
 | **“Say GAY” Buttons** | Merch / advocacy item |
 | **2026 Summer Book Club** | Program promo |
-| **Jerry Newberry GSA Grant** | Page: [newberry.html](https://nea-lgbtqc.org/newberry.html); Wufoo application link on grant page; **verify annual deadline** (homepage once listed Jan 8, 2027 submission) |
-| **Books** | [books.html](https://nea-lgbtqc.org/books.html); PDF book list: `/documents/misc/LGBTQ%20age-appropriate%20book-list.pdf` |
+| **Jerry Newberry GSA Grant** | Future page e.g. `newberry.html`; Wufoo or other form per cycle; **verify annual deadline** |
+| **Books** | Future `books.html`; PDF book list path e.g. `documents/misc/LGBTQ age-appropriate book-list.pdf` when hosted in-repo |
 
 ---
 
-## Books & resources ([books.html](https://nea-lgbtqc.org/books.html))
+## Books & resources
 
 - Intro: age-appropriate book list for educators (Caucus-compiled).
-- **PDF:** [LGBTQ age-appropriate book list](https://nea-lgbtqc.org/documents/misc/LGBTQ%20age-appropriate%20book-list.pdf)
+- **PDF:** Host under site `documents/` (or equivalent) when available.
 - **External lists linked:** ALA Rainbow Booklist, Bank Street LGBT children’s list, GSA Network book PDF, Gender Spectrum annotated bib, LAPL/SFPL lists, Stonewall Awards, Welcoming Schools bibliographies — **check each link** (some may be stale HTTP).
 
 ---
 
-## Jerry Newberry GSA Grant ([newberry.html](https://nea-lgbtqc.org/newberry.html))
+## Jerry Newberry GSA Grant
 
-- Honors Jerry Newberry ([bio](https://nea-lgbtqc.org/newberrybio.html)).
+- Honors Jerry Newberry (bio page when added to this site).
 - Supports student-facing projects promoting LGBTQ+ understanding/respect in **public schools**; up to **$500**.
 - Themes: safety, students of color involvement, allies, gender identity, community awareness.
 - **Not** for release time/stipends; certain NEA bodies/caucus steering not eligible.
-- Application via **Wufoo** (URL on live page — update each cycle).
+- Application via **Wufoo** or successor (URL updated each cycle).
 
 ---
 
@@ -80,7 +82,7 @@
 
 ## Sidebar / partner links (homepage link lists)
 
-Representative outbound links used on site (audit for HTTPS and redirects on rebuild): ACLU, Advocates For Youth, GLAAD, GLSEN, Groundspark, GSA Network, HRC, NEA, NEA Bully Free, PFLAG, The Advocate, The Task Force, The Trevor Project, Tyler Clementi Foundation, Welcoming Schools.
+Representative outbound links to audit for HTTPS and redirects on rebuild: ACLU, Advocates For Youth, GLAAD, GLSEN, Groundspark, GSA Network, HRC, NEA, NEA Bully Free, PFLAG, The Advocate, The Task Force, The Trevor Project, Tyler Clementi Foundation, Welcoming Schools.
 
 ---
 
@@ -97,11 +99,11 @@ Examples of dynamic/embed content:
 
 - [ ] Map all HTML pages and retire or redirect broken paths  
 - [ ] Replace HTTP book resource links where possible  
-- [ ] Confirm **imhere@**, **info@**, grant form, and PDF URLs  
+- [ ] Confirm **imhere@**, **info@**, grant form, and PDF URLs on the deployed domain  
 - [ ] Add responsive images for merch/program graphics  
 - [ ] Keep mission + 501(c)(3) + disclaimer visible in footer  
 - [ ] Optional: separate **I'm HERE** landing consistent with badge QR destination  
 
 ---
 
-*This inventory was assembled from public pages; it is not an official publication of the NEA-LGBTQ+ Caucus.*
+*This inventory was assembled from legacy public pages; it is not an official publication of the NEA-LGBTQ+ Caucus.*

@@ -15,3 +15,50 @@
     });
   });
 })();
+
+(function () {
+  var form = document.getElementById("member-signup-form");
+  if (!form) return;
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      return;
+    }
+
+    var name = (form.querySelector("#signup-name") || {}).value || "";
+    var email = (form.querySelector("#signup-email") || {}).value || "";
+    var nea = (form.querySelector("#signup-nea") || {}).value || "";
+    var role = (form.querySelector("#signup-role") || {}).value || "";
+    var state = (form.querySelector("#signup-state") || {}).value || "";
+    var affiliate = (form.querySelector("#signup-affiliate") || {}).value || "";
+    var notes = (form.querySelector("#signup-notes") || {}).value || "";
+
+    var lines = [
+      "NEA LGBTQ+ Caucus — member signup",
+      "",
+      "Full name: " + name.trim(),
+      "Email: " + email.trim(),
+      "NEA membership: " + nea,
+    ];
+    if (role) lines.push("Role: " + role);
+    if (state.trim()) lines.push("State: " + state.trim().toUpperCase());
+    if (affiliate.trim()) lines.push("Local / affiliate: " + affiliate.trim());
+    if (notes.trim()) {
+      lines.push("");
+      lines.push("Notes:");
+      lines.push(notes.trim());
+    }
+
+    var subject = "Member signup — NEA LGBTQ+ Caucus";
+    var body = lines.join("\n");
+    var href =
+      "mailto:info@nea-lgbtqc.org?subject=" +
+      encodeURIComponent(subject) +
+      "&body=" +
+      encodeURIComponent(body);
+
+    window.location.href = href;
+  });
+})();

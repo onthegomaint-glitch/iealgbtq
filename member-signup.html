@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sign up to connect with the NEA LGBTQ+ Caucus — member interest form sent by email." />
+  <title>Member signup | NEA LGBTQ+ Caucus</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;0,9..40,800;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span class="logo-text">NEA <strong>LGBTQ+</strong> Caucus</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" id="nav-toggle">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="im-here.html">I'm HERE</a></li>
+          <li><a href="resources.html">Resources</a></li>
+          <li><a href="training.html">Training</a></li>
+          <li><a href="advocacy.html">Advocacy</a></li>
+          <li><a href="member-signup.html" aria-current="page">Member signup</a></li>
+          <li><a href="idaho-spotlight.html">Idaho spotlight</a></li>
+          <li><a href="connect.html" class="nav-cta" aria-label="Get involved with the NEA LGBTQ+ Caucus">Get involved</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="member-signup" class="section section-signup" aria-labelledby="member-signup-heading">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="member-signup-heading">Member signup</h2>
+          <p class="section-sub">Share your contact information and a little context so the caucus can follow up. Read <strong>About us</strong> below, then complete the form—or see the <a href="index.html">home page</a> for the same overview.</p>
+        </header>
+
+        <div class="signup-layout">
+          <div class="signup-about">
+            <h3 class="signup-about-title">About us</h3>
+            <p>The National Education Association Lesbian, Gay, Bisexual, Transgender, Queer+ Caucus was founded in the 1980’s by a handful of NEA Members seeking to provide a means of professional support for gay and lesbian colleagues.</p>
+            <p>The NEA-LGBTQ+ Caucus works to provide educators, education support professionals, and students with safe schools free of anti-LGBTQ+ bias and intolerance, and to provide sound education programs for all students.</p>
+            <h4 class="signup-mission-title">Our mission</h4>
+            <p class="signup-mission-text">The NEA-LGBTQ+ Caucus, in order to eliminate institutional discrimination and anti-LGBTQ+ bias, monitors and participates in the development of NEA policies and activities, provides resources and fosters better communication among educators, students, and communities.</p>
+          </div>
+
+          <form class="signup-form" id="member-signup-form" aria-describedby="signup-form-desc">
+            <p class="signup-form-lead" id="signup-form-desc">Your answers are sent by email—nothing is stored on this website.</p>
+
+            <div class="form-field">
+              <label for="signup-name">Full name <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="signup-name" name="name" required autocomplete="name" />
+            </div>
+            <div class="form-field">
+              <label for="signup-email">Email <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="signup-email" name="email" required autocomplete="email" />
+            </div>
+            <div class="form-field">
+              <label for="signup-nea">NEA membership <span class="req" aria-hidden="true">*</span></label>
+              <select id="signup-nea" name="nea_member" required>
+                <option value="">Select one</option>
+                <option value="Yes, I am an NEA member">Yes, I am an NEA member</option>
+                <option value="Not currently an NEA member">Not currently an NEA member</option>
+                <option value="Prefer not to say">Prefer not to say</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="signup-role">Role / how you work in education</label>
+              <select id="signup-role" name="role">
+                <option value="">Select one (optional)</option>
+                <option value="K–12 educator">K–12 educator</option>
+                <option value="Education support professional">Education support professional</option>
+                <option value="Higher education">Higher education</option>
+                <option value="Retired educator or ESP">Retired educator or ESP</option>
+                <option value="Student">Student</option>
+                <option value="Community ally">Community ally</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-field form-field--split">
+              <div>
+                <label for="signup-state">State</label>
+                <input type="text" id="signup-state" name="state" maxlength="2" placeholder="e.g. ID" autocomplete="address-level1" />
+              </div>
+              <div>
+                <label for="signup-affiliate">Local / state affiliate (if any)</label>
+                <input type="text" id="signup-affiliate" name="affiliate" autocomplete="organization" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label for="signup-notes">Anything else you want us to know</label>
+              <textarea id="signup-notes" name="notes" rows="4" placeholder="Optional — interests, how you heard about the caucus, etc."></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">Open email to send signup</button>
+            </div>
+            <p class="signup-fineprint" role="note">Submitting opens your default email app with a message to <a href="mailto:info@nea-lgbtqc.org">info@nea-lgbtqc.org</a>. If your device blocks mail links, copy the address and send the same details manually.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p><strong>NEA LGBTQ+ Caucus</strong> — National Education Association Lesbian, Gay, Bisexual, Transgender, Queer+ Caucus.</p>
+      <p class="footer-disclaimer">External links are for convenience; the caucus does not control third-party content. The views expressed are those of the Caucus; the Caucus does not speak for NEA unless expressly stated.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
