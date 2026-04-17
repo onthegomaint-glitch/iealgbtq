@@ -494,23 +494,23 @@ a:hover {
   font-size: 1.1rem;
 }
 
-.section-about {
+.section-home {
   background: linear-gradient(180deg, rgba(36, 64, 142, 0.08), transparent);
 }
 
-.about-story {
+.home-story {
   max-width: 720px;
   margin: 0 auto 2rem;
 }
 
-.about-story p {
+.home-story p {
   margin: 0 0 1rem;
   color: var(--text-muted);
   font-size: 1.02rem;
   line-height: 1.65;
 }
 
-.about-mission-title {
+.home-mission-title {
   font-family: var(--font-display);
   font-size: 1.15rem;
   font-weight: 700;
@@ -518,31 +518,31 @@ a:hover {
   color: var(--text);
 }
 
-.about-mission-text {
+.home-mission-text {
   margin: 0 0 1.5rem !important;
   line-height: 1.65;
 }
 
-.about-programs-wrap {
+.home-programs-wrap {
   max-width: 720px;
   margin: 0 auto 2.5rem;
 }
 
-.about-programs-card {
+.home-programs-card {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 1.5rem 1.5rem 1.35rem;
 }
 
-.about-programs-card h2,
-.about-programs-card h3 {
+.home-programs-card h2,
+.home-programs-card h3 {
   font-family: var(--font-display);
   font-size: 1.15rem;
   margin: 0 0 0.75rem;
 }
 
-.about-disclaimer {
+.home-disclaimer {
   margin: 2.5rem auto 0;
   max-width: 720px;
   font-size: 0.82rem;
@@ -845,6 +845,17 @@ a:hover {
   font-style: italic;
 }
 
+.policy-visual-note {
+  margin: 0.75rem 0 1rem;
+  padding: 0.65rem 0.85rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  background: rgba(91, 206, 250, 0.08);
+  border: 1px solid rgba(91, 206, 250, 0.25);
+  border-radius: var(--radius);
+}
+
 .policy-outline {
   margin: 0.75rem 0 0;
   padding-left: 1.35rem;
@@ -853,11 +864,64 @@ a:hover {
 }
 
 .policy-outline li {
-  margin-bottom: 0.65rem;
+  margin-bottom: 1.25rem;
 }
 
 .policy-outline li:last-child {
   margin-bottom: 0;
+}
+
+.policy-item-grid {
+  display: grid;
+  grid-template-columns: minmax(108px, 150px) 1fr;
+  gap: 1rem 1.15rem;
+  align-items: start;
+}
+
+.policy-item-visual {
+  margin: 0;
+}
+
+.policy-item-visual img {
+  display: block;
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.policy-item-caption {
+  display: block;
+  margin-top: 0.45rem;
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--text-muted);
+  font-style: normal;
+}
+
+.policy-item-body {
+  min-width: 0;
+}
+
+@media (max-width: 640px) {
+  .policy-item-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .policy-item-visual {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    max-width: 200px;
+    margin-inline: auto;
+  }
+
+  .policy-item-visual img {
+    max-width: 160px;
+  }
 }
 
 .policy-cites {
@@ -1123,14 +1187,14 @@ a:hover {
   }
 }
 
-.signup-about {
+.signup-overview {
   background: var(--bg-card);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 1.5rem 1.5rem 1.35rem;
 }
 
-.signup-about-title {
+.signup-overview-title {
   font-family: var(--font-display);
   font-size: 1.25rem;
   font-weight: 700;
@@ -1138,14 +1202,14 @@ a:hover {
   color: var(--text);
 }
 
-.signup-about p {
+.signup-overview p {
   margin: 0 0 1rem;
   color: var(--text-muted);
   font-size: 0.98rem;
   line-height: 1.65;
 }
 
-.signup-about p:last-of-type {
+.signup-overview p:last-of-type {
   margin-bottom: 0;
 }
 
@@ -1298,6 +1362,88 @@ a:hover {
   color: var(--text-muted);
   max-width: 560px;
   margin-inline: auto !important;
+}
+
+/* Idaho spotlight — legal disclaimer gate (must acknowledge) */
+html.idaho-gate-active {
+  overflow: hidden;
+}
+
+html.idaho-gate-active body {
+  overflow: hidden;
+}
+
+.legal-gate-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.25rem;
+  background: rgba(10, 10, 14, 0.88);
+  backdrop-filter: blur(6px);
+}
+
+.legal-gate-overlay[hidden] {
+  display: none !important;
+}
+
+.legal-gate-panel {
+  width: 100%;
+  max-width: 28rem;
+  padding: 1.5rem 1.5rem 1.35rem;
+  background: var(--bg-deep);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.legal-gate-title {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.5vw, 1.45rem);
+  font-weight: 800;
+  margin: 0 0 1rem;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.legal-gate-body {
+  margin-bottom: 1.25rem;
+}
+
+.legal-gate-body p {
+  margin: 0 0 0.85rem;
+  font-size: 0.98rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+.legal-gate-body p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-gate-body strong {
+  color: var(--text);
+}
+
+.legal-gate-sub {
+  font-size: 0.9rem !important;
+  font-style: italic;
+}
+
+.legal-gate-repeat {
+  margin-top: 0.85rem !important;
+  margin-bottom: 0 !important;
+  font-size: 0.82rem !important;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.legal-gate-ack {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
 }
 
 @media (max-width: 768px) {

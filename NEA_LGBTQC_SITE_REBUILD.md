@@ -6,7 +6,7 @@
 
 **Organization:** NEA GLBTC Inc — registered 501(c)(3).
 
-**General contact:** Use the caucus email addresses published on the **Connect** page and in the site footer (`connect.html`, `index.html`).
+**General contact:** Use the caucus email addresses published on the **Connect** page (`connect.html`), via **Member signup** (`member-signup.html`), and in the site footer (`index.html`).
 
 ---
 
@@ -17,7 +17,7 @@
 
 ---
 
-## About (homepage)
+## Home (homepage)
 
 **Founding:** Caucus founded in the **1980s** by NEA members seeking professional support for gay and lesbian colleagues.
 

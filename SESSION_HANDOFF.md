@@ -7,14 +7,14 @@
 - **Static site** in this folder (`iealgbtq`): multiple HTML pages, no build step (open `index.html` or serve the folder).
 - **Purpose:** Public site for the **NEA LGBTQ+ Caucus** (National Education Association): resources, training/advocacy context, Idaho spotlight, I’m HERE, member signup, and get involved.
 - **Visual design:** Dark background, gradients, floating emoji accents, rounded cards. **Color system** — inclusive Pride palette (Progress-style) in CSS variables in `css/style.css`.
-- **Layout:** `index.html` is the home/about page; other sections live in separate files (`resources.html`, `im-here.html`, etc.). Mobile nav in `js/main.js`; `prefers-reduced-motion` in CSS.
+- **Layout:** `index.html` is the home page; other sections live in separate files (`resources.html`, `im-here.html`, etc.). Mobile nav in `js/main.js`; `prefers-reduced-motion` in CSS.
 - **Accessibility / UX:** Skip link, sticky header, mobile nav (hamburger).
 
 ## File map
 
 | File | Role |
 |------|------|
-| `index.html` | Home / About |
+| `index.html` | Home |
 | `*.html` | Other section pages |
 | `css/style.css` | Layout, theme, components |
 | `js/main.js` | Mobile navigation; member signup mailto helper |

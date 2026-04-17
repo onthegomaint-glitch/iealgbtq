@@ -54,7 +54,7 @@
     var subject = "Member signup — NEA LGBTQ+ Caucus";
     var body = lines.join("\n");
     var href =
-      "mailto:info@nea-lgbtqc.org?subject=" +
+      "mailto:iealgbtqcaucus@gmail.com?subject=" +
       encodeURIComponent(subject) +
       "&body=" +
       encodeURIComponent(body);
