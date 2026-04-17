@@ -535,6 +535,243 @@ a:hover {
   font-style: italic;
 }
 
+.resource-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  max-width: 820px;
+  margin-inline: auto;
+}
+
+.resource-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.5rem 1.35rem;
+  border-left: 5px solid var(--border);
+}
+
+/* Pride-palette accents per subsection (border-left after border so stripe color wins) */
+.resource-block--schools {
+  border: 1px solid rgba(36, 64, 142, 0.22);
+  border-left: 5px solid var(--c-blue);
+  background: linear-gradient(145deg, rgba(36, 64, 142, 0.14), rgba(13, 13, 15, 0.92));
+}
+
+.resource-block--crisis {
+  border: 1px solid rgba(228, 3, 3, 0.32);
+  border-left: 5px solid var(--c-red);
+  background: linear-gradient(160deg, rgba(228, 3, 3, 0.12), rgba(13, 13, 15, 0.95));
+}
+
+.resource-block--rights {
+  border: 1px solid rgba(115, 41, 130, 0.28);
+  border-left: 5px solid var(--c-violet);
+  background: linear-gradient(145deg, rgba(115, 41, 130, 0.12), rgba(13, 13, 15, 0.94));
+}
+
+.resource-block--idaho {
+  border: 1px solid rgba(0, 128, 38, 0.25);
+  border-left: 5px solid var(--c-green);
+  background: linear-gradient(145deg, rgba(0, 128, 38, 0.1), rgba(13, 13, 15, 0.94));
+}
+
+.resource-block--intersection {
+  border: 1px solid rgba(120, 79, 23, 0.3);
+  border-left: 5px solid var(--c-brown);
+  background: linear-gradient(145deg, rgba(120, 79, 23, 0.12), rgba(13, 13, 15, 0.94));
+}
+
+.resource-block--higher-ed {
+  border: 1px solid rgba(91, 206, 250, 0.22);
+  border-left: 5px solid var(--c-trans-pink);
+  background: linear-gradient(
+    145deg,
+    rgba(91, 206, 250, 0.08),
+    rgba(245, 169, 184, 0.08),
+    rgba(13, 13, 15, 0.94)
+  );
+}
+
+.resource-block h3 {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.resource-block--schools h3 {
+  color: #a8c4ff;
+}
+
+.resource-block--crisis h3 {
+  color: #ff8a8a;
+}
+
+.resource-block--rights h3 {
+  color: #d4a3e0;
+}
+
+.resource-block--idaho h3 {
+  color: #7dd89a;
+}
+
+.resource-block--intersection h3 {
+  color: #d4a574;
+}
+
+.resource-block--higher-ed h3 {
+  color: #9ee0ff;
+}
+
+.resource-intro {
+  margin: 0 0 1rem;
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.resource-links {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.resource-links li {
+  margin-bottom: 0.55rem;
+}
+
+.resource-links li:last-child {
+  margin-bottom: 0;
+}
+
+.resource-links a {
+  font-weight: 600;
+  color: var(--c-trans-blue);
+}
+
+.resource-links a:hover {
+  color: var(--c-trans-pink);
+}
+
+.inline-link-list {
+  margin: 0.75rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.inline-link-list li {
+  margin-bottom: 0.4rem;
+}
+
+.inline-link-list a {
+  font-weight: 600;
+}
+
+.advocacy-links {
+  margin: 1rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.advocacy-links li {
+  margin-bottom: 0.45rem;
+}
+
+.advocacy-links a {
+  font-weight: 600;
+}
+
+.container--readable {
+  max-width: 720px;
+}
+
+.section-idaho-students {
+  background: linear-gradient(180deg, rgba(0, 128, 38, 0.06), transparent);
+  padding-bottom: 5rem;
+}
+
+.idaho-guide {
+  display: flex;
+  flex-direction: column;
+  gap: 1.75rem;
+}
+
+.idaho-guide-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.5rem 1.35rem;
+}
+
+.idaho-guide-block h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem;
+}
+
+.idaho-guide-block p {
+  margin: 0 0 0.85rem;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.idaho-guide-block p:last-child {
+  margin-bottom: 0;
+}
+
+.idaho-guide-block--policy {
+  border-color: rgba(36, 64, 142, 0.35);
+}
+
+.policy-lede {
+  font-size: 0.92rem !important;
+  font-style: italic;
+}
+
+.policy-outline {
+  margin: 0.75rem 0 0;
+  padding-left: 1.35rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.policy-outline li {
+  margin-bottom: 0.65rem;
+}
+
+.policy-outline li:last-child {
+  margin-bottom: 0;
+}
+
+.policy-outline strong {
+  color: var(--text);
+}
+
+.practice-list {
+  margin: 0;
+  padding-left: 1.25rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.practice-list li {
+  margin-bottom: 0.45rem;
+}
+
+.legal-note {
+  font-style: normal !important;
+  text-align: left !important;
+  max-width: none !important;
+}
+
+.section-idaho-students .section-note {
+  margin-top: 2.5rem;
+}
+
 .section-training {
   background: linear-gradient(180deg, rgba(115, 41, 130, 0.1), transparent);
 }
@@ -607,6 +844,169 @@ a:hover {
   color: var(--text-muted);
 }
 
+/* NEA national partner */
+.section-nea-national {
+  background: linear-gradient(180deg, rgba(115, 41, 130, 0.08), transparent);
+  padding-bottom: 4.5rem;
+}
+
+.nea-national-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+  max-width: 960px;
+  margin-inline: auto;
+}
+
+.nea-national-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem 1.5rem 1.35rem;
+}
+
+.nea-national-card h3 {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  margin: 0 0 0.75rem;
+}
+
+.nea-national-card p {
+  margin: 0 0 0.85rem;
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.nea-mission {
+  font-size: 0.92rem !important;
+  line-height: 1.55;
+  color: var(--text-muted) !important;
+  padding-top: 0.35rem;
+  border-top: 1px solid var(--border);
+}
+
+.nea-programs {
+  margin: 0 0 1rem;
+  padding-left: 1.2rem;
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.nea-programs li {
+  margin-bottom: 0.45rem;
+}
+
+.nea-programs a {
+  font-weight: 600;
+}
+
+.nea-contact {
+  margin: 0 !important;
+  font-size: 0.95rem;
+}
+
+.nea-footer-note {
+  margin: 2rem auto 0;
+  max-width: 720px;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* I'm HERE (NEA badge program) */
+.section-kicker {
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--c-trans-pink);
+  margin: 0 0 0.5rem;
+}
+
+.section-im-here {
+  padding-bottom: 4.5rem;
+  border-top: 1px solid var(--border);
+}
+
+.im-here-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: start;
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+.im-here-figure {
+  margin: 0;
+}
+
+.im-here-figure img {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.im-here-caption {
+  margin-top: 0.65rem;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.im-here-copy {
+  color: var(--text-muted);
+  font-size: 0.98rem;
+}
+
+.im-here-lead {
+  margin: 0 0 1rem;
+  line-height: 1.65;
+}
+
+.im-here-subhead {
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 1.25rem 0 0.4rem;
+}
+
+.im-here-copy p {
+  margin: 0 0 0.85rem;
+}
+
+.im-here-email {
+  font-size: 1.1rem;
+  margin: 0.25rem 0 1rem !important;
+}
+
+.im-here-email a {
+  font-weight: 700;
+}
+
+.im-here-disclaimer {
+  margin-top: 1.25rem !important;
+  padding: 1rem 1.1rem;
+  border-radius: var(--radius);
+  border: 1px solid rgba(228, 3, 3, 0.35);
+  background: rgba(228, 3, 3, 0.06);
+  color: #f0a8a8 !important;
+  font-size: 0.88rem !important;
+  line-height: 1.55;
+}
+
+.im-here-disclaimer strong {
+  color: #ffc9c9;
+}
+
+@media (max-width: 900px) {
+  .im-here-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
 .section-connect {
   padding: 5rem 0;
   background:
@@ -634,10 +1034,18 @@ a:hover {
   color: var(--text-muted);
 }
 
+.connect-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
 .connect-fineprint {
-  margin-top: 1rem;
+  margin: 0;
   font-size: 0.85rem;
   color: var(--text-muted);
+  max-width: 40ch;
 }
 
 .site-footer {
