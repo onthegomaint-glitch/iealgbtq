@@ -20,6 +20,25 @@
   var form = document.getElementById("member-signup-form");
   if (!form) return;
 
+  var roleSelect = form.querySelector("#signup-role");
+  var roleOtherWrap = form.querySelector("#signup-role-other-wrap");
+  var roleOtherInput = form.querySelector("#signup-role-other");
+
+  function syncRoleOtherField() {
+    if (!roleSelect || !roleOtherWrap || !roleOtherInput) return;
+    var isOther = roleSelect.value === "Other";
+    roleOtherWrap.hidden = !isOther;
+    roleOtherInput.required = isOther;
+    if (!isOther) {
+      roleOtherInput.value = "";
+    }
+  }
+
+  if (roleSelect) {
+    roleSelect.addEventListener("change", syncRoleOtherField);
+    syncRoleOtherField();
+  }
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
     if (!form.checkValidity()) {
@@ -31,6 +50,8 @@
     var email = (form.querySelector("#signup-email") || {}).value || "";
     var nea = (form.querySelector("#signup-nea") || {}).value || "";
     var role = (form.querySelector("#signup-role") || {}).value || "";
+    var roleOtherDetail =
+      (form.querySelector("#signup-role-other") || {}).value || "";
     var state = (form.querySelector("#signup-state") || {}).value || "";
     var affiliate = (form.querySelector("#signup-affiliate") || {}).value || "";
     var notes = (form.querySelector("#signup-notes") || {}).value || "";
@@ -42,9 +63,17 @@
       "Email: " + email.trim(),
       "NEA membership: " + nea,
     ];
-    if (role) lines.push("Role: " + role);
+    if (role) {
+      if (role === "Other" && roleOtherDetail.trim()) {
+        lines.push("Role: Other — " + roleOtherDetail.trim());
+      } else if (role === "Other") {
+        lines.push("Role: Other");
+      } else {
+        lines.push("Role: " + role);
+      }
+    }
     if (state.trim()) lines.push("State: " + state.trim().toUpperCase());
-    if (affiliate.trim()) lines.push("Local / affiliate: " + affiliate.trim());
+    if (affiliate.trim()) lines.push("Local / District affiliate: " + affiliate.trim());
     if (notes.trim()) {
       lines.push("");
       lines.push("Notes:");
