@@ -747,6 +747,27 @@ a:hover {
   margin-bottom: 0;
 }
 
+.policy-cites {
+  display: block;
+  margin-top: 0.65rem;
+  padding: 0.65rem 0.75rem;
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--text-muted);
+  background: rgba(255, 255, 255, 0.03);
+  border-left: 3px solid var(--c-blue);
+  border-radius: 0 8px 8px 0;
+}
+
+.policy-cites strong {
+  color: var(--c-trans-blue);
+  font-weight: 700;
+}
+
+.policy-cites a {
+  font-weight: 600;
+}
+
 .policy-outline strong {
   color: var(--text);
 }
@@ -940,6 +961,21 @@ a:hover {
 
 .im-here-figure {
   margin: 0;
+}
+
+.im-here-image-link {
+  display: block;
+  line-height: 0;
+  border-radius: var(--radius);
+}
+
+.im-here-image-link:focus-visible {
+  outline: 2px solid var(--c-trans-blue);
+  outline-offset: 3px;
+}
+
+.im-here-caption a {
+  font-weight: 600;
 }
 
 .im-here-figure img {

@@ -44,7 +44,7 @@
 
 | Module | Notes / URLs |
 |--------|----------------|
-| **I'm HERE** | Landing: [imhere.html](https://nea-lgbtqc.org/imhere.html); toolkit via QR on badge; order form (Wufoo) linked from that page; email [imhere@nea-lgbtqc.org](mailto:imhere@nea-lgbtqc.org) |
+| **I'm HERE** | Overview: [whatisimhere.html](https://www.nea-lgbtqc.org/whatisimhere.html); orders/toolkit: [imhere.html](https://nea-lgbtqc.org/imhere.html); email [imhere@nea-lgbtqc.org](mailto:imhere@nea-lgbtqc.org) |
 | **2025–26 Rainbow Series** | Series branding on homepage — pull detail from inner page if present |
 | **“Say GAY” Buttons** | Merch / advocacy item |
 | **2026 Summer Book Club** | Program promo |
